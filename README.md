@@ -1,16 +1,21 @@
-# firebase_dummy
+# Flutter Week 5: Firebase Authentication App
 
-A new Flutter project.
+A Flutter app with Firebase Email/Password authentication and Firestore for storing user data.
 
-## Getting Started
+## Features
+- Login and Signup screens using Firebase Authentication.
+- Stores user name and email in Firestore.
+- Displays user profile with real-time data from Firestore.
+- Sign-out functionality.
 
-This project is a starting point for a Flutter application.
+## Setup Instructions
+1. Clone: `git clone https://github.com/Real-Ibrahim/flutter-week5-firebase-app`
+2. Navigate: `cd firebase_dummy`
+3. Install: `flutter pub get`
+4. Add `google-services.json` to `android/app` (from Firebase Console).
+5. Run: `flutter run`
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Prerequisites
+- Flutter SDK
+- Firebase project with Authentication and Firestore enabled
+- Emulator or device
