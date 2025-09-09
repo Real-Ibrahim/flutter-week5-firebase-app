@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "520061397449",
+    "project_id": "fir-dummy-b1bb3",
+    "storage_bucket": "fir-dummy-b1bb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520061397449:android:57372d8961096daa26e018",
+        "android_client_info": {
+          "package_name": "com.nightowl.firebase_dummy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD_uXnaaLO-fyxsAwchGTGqUnaG_7sx2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
